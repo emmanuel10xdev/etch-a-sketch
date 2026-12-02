@@ -1,2 +1,17 @@
-# etch-a-sketch
-A browser-based drawing application built with HTML, CSS, and JavaScript. Users can create pixelated artwork by hovering over a grid of squares, customize the grid size, and experiment with random colors and progressive darkening effects. The project demonstrates DOM manipulation, event handling, and Flexbox layout.
+# Etch-a-Sketch 🎨
+
+A simple drawing game made with HTML, CSS, and JavaScript.
+
+## How to Play
+- Move your mouse over the squares to draw.
+- Click **Change Grid Size** to choose a new grid size.
+- Click **Clear Canvas** to start again.
+- Watch the squares change into fun random colours!
+
+## Built With
+- HTML
+- CSS
+- JavaScript
+
+## Live Demo
+Coming soon!
